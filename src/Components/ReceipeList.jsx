@@ -37,7 +37,8 @@ const ReceipeList = () => {
         {recipes.map((recipe) => (
           <div className="card" key={recipe.id}>
             
-            {/* Image */}
+            
+            
             <img
               src={recipe.image}
               alt={recipe.name}
